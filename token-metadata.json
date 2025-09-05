@@ -1,0 +1,9 @@
+{
+  "name": "Trc20 USDT.",
+  "symbol": "USDT.",
+  "decimals": 6,
+  "totalSupply": "1,000,000,000",
+  "network": "TRON Mainnet (TRX)",
+  "contract": "TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN",
+  "explorer": "https://tronscan.org/#/contract/TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN"
+}

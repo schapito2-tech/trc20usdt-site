@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trc20 USDT. — Oficial</title>
+  <meta name="description" content="Trc20 USDT. (USDT.) — Token TRC20 con 6 decimales en TRON Mainnet."/>
+  <link rel="icon" href="/assets/icon-512.png" sizes="512x512"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.65); }
+  </style>
+  <script>
+    async function copyContract() {
+      const addr = "TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN";
+      try {
+        await navigator.clipboard.writeText(addr);
+        const el = document.getElementById('copyState');
+        el.textContent = '¡Copiado!';
+        setTimeout(()=> el.textContent='Copiar', 1500);
+      } catch(e) { alert('Copia manual: ' + addr); }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <header class="sticky top-0 z-20 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="./assets/logo-trc20-usdt.png" alt="logo USDT." class="w-10 h-10 rounded-full shadow" />
+        <span class="font-semibold"> Trc20 USDT. </span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-emerald-600">Sobre</a>
+        <a href="#tokenomics" class="hover:text-emerald-600">Tokenomics</a>
+        <a href="#links" class="hover:text-emerald-600">Enlaces</a>
+      </nav>
+      <a href="https://tronscan.org/#/contract/TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN" target="_blank" class="text-sm bg-emerald-600 text-white px-3 py-2 rounded-lg shadow hover:bg-emerald-700">Ver en TronScan</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="relative">
+      <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            Trc20 USDT. <span class="text-emerald-600">(USDT.)</span>
+          </h1>
+          <p class="mt-4 text-slate-600 text-lg">
+            Token TRC20 con 6 decimales en TRON Mainnet. Transparente, simple y compatible con el ecosistema.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <button onclick="copyContract()" class="px-4 py-2 rounded-lg border border-slate-300 hover:bg-slate-100">
+              <span class="font-mono">TUNbr2…hL4LdN</span> <span id="copyState" class="ml-2 text-emerald-600">Copiar</span>
+            </button>
+            <a href="https://tronscan.org/#/contract/TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN" target="_blank" class="px-4 py-2 rounded-lg bg-emerald-600 text-white hover:bg-emerald-700">TronScan</a>
+          </div>
+          <dl class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="glass p-4 rounded-xl shadow">
+              <dt class="text-xs uppercase text-slate-500">Símbolo</dt>
+              <dd class="text-lg font-semibold">USDT.</dd>
+            </div>
+            <div class="glass p-4 rounded-xl shadow">
+              <dt class="text-xs uppercase text-slate-500">Decimales</dt>
+              <dd class="text-lg font-semibold">6</dd>
+            </div>
+            <div class="glass p-4 rounded-xl shadow">
+              <dt class="text-xs uppercase text-slate-500">Supply</dt>
+              <dd class="text-lg font-semibold">1,000,000,000</dd>
+            </div>
+            <div class="glass p-4 rounded-xl shadow">
+              <dt class="text-xs uppercase text-slate-500">Red</dt>
+              <dd class="text-lg font-semibold">TRON Mainnet (TRX)</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="flex justify-center md:justify-end">
+          <img src="./assets/logo-trc20-usdt.png" alt="Logo USDT." class="w-64 h-64 md:w-80 md:h-80 rounded-3xl shadow-xl ring-1 ring-emerald-200"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-14 bg-white border-t border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-2xl font-bold">Sobre el Token</h2>
+          <p class="mt-3 text-slate-600">
+            Trc20 USDT. es un token TRC20 con 6 decimales desplegado en TRON Mainnet. Está pensado para operaciones simples,
+            trazabilidad en cadena y compatibilidad con wallets y DEX del ecosistema TRON.
+          </p>
+          <ul class="mt-4 list-disc pl-6 text-slate-600">
+            <li>Contrato transparente, código verificado en TronScan.</li>
+            <li>Bajo costo de transacciones gracias a energía/bandwidth.</li>
+            <li>Fácil de integrar en exchanges y herramientas de terceros.</li>
+          </ul>
+        </div>
+        <div class="glass p-6 rounded-2xl shadow">
+          <h3 class="font-semibold">Detalles del Contrato</h3>
+          <div class="mt-3 text-sm">
+            <div class="flex items-center justify-between py-2 border-b">
+              <span>Dirección</span>
+              <code class="font-mono">TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN</code>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b">
+              <span>Decimales</span><span>6</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b">
+              <span>Símbolo</span><span>USDT.</span>
+            </div>
+            <div class="flex items-center justify-between py-2">
+              <span>Explorer</span>
+              <a class="text-emerald-600 hover:underline" href="https://tronscan.org/#/contract/TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN" target="_blank">Ver en TronScan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOKENOMICS -->
+    <section id="tokenomics" class="py-14">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-bold">Tokenomics</h2>
+        <p class="mt-3 text-slate-600">
+          El supply inicial se asignó al deployer. Puedes actualizar esta sección si defines asignaciones a liquidez, comunidad o reservas.
+        </p>
+        <div class="mt-6 grid md:grid-cols-3 gap-4">
+          <div class="p-5 border rounded-xl">
+            <div class="text-sm text-slate-500">Supply Total</div>
+            <div class="text-xl font-semibold">1,000,000,000 USDT.</div>
+          </div>
+          <div class="p-5 border rounded-xl">
+            <div class="text-sm text-slate-500">Decimales</div>
+            <div class="text-xl font-semibold">6</div>
+          </div>
+          <div class="p-5 border rounded-xl">
+            <div class="text-sm text-slate-500">Contrato</div>
+            <div class="text-xs font-mono break-all">TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINKS -->
+    <section id="links" class="py-14 bg-white border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-bold">Enlaces Oficiales</h2>
+        <ul class="mt-4 grid md:grid-cols-2 gap-3">
+          <li><a class="block p-4 border rounded-xl hover:bg-slate-50" href="https://tronscan.org/#/contract/TUNbr2CbUQiPmve5uUu2jyw9NN3BhL4LdN" target="_blank">Contrato en TronScan</a></li>
+          <li><a class="block p-4 border rounded-xl hover:bg-slate-50" href="./token-metadata.json" target="_blank">Metadata JSON</a></li>
+          <li><span class="block p-4 border rounded-xl text-slate-400">Twitter (próximamente)</span></li>
+          <li><span class="block p-4 border rounded-xl text-slate-400">Telegram (próximamente)</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8">
+    <div class="max-w-6xl mx-auto px-4 text-sm text-slate-500">
+      © Trc20 USDT. • TRON Mainnet • Hecho con ❤
+    </div>
+  </footer>
+</body>
+</html>
